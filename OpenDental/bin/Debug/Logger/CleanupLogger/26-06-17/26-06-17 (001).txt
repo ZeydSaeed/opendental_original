@@ -30,3 +30,403 @@
 06/17/26 06:39:41:084	Scanned 12 of 12. 100% done.
 06/17/26 06:39:41:084	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
 06/17/26 06:39:41:084	Directory scan complete.
+06/17/26 07:21:18:208	Scanning files.
+06/17/26 07:21:18:208	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:21:18:218	Deleting 0 files... 0.00 MB
+06/17/26 07:21:18:218	File scan complete.
+06/17/26 07:21:18:218	Scanning 14 directories.
+06/17/26 07:21:18:218	Scanned 0 of 14. 0% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:21:18:218	Scanned 1 of 14. 7% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:21:18:218	Scanned 2 of 14. 14% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:21:18:218	Scanned 3 of 14. 21% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:21:18:218	Scanned 4 of 14. 28% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:21:18:218	Scanned 5 of 14. 35% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:21:18:218	Scanned 6 of 14. 42% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:21:18:218	Scanned 7 of 14. 50% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:21:18:218	Scanned 8 of 14. 57% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:21:18:218	Scanned 9 of 14. 64% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:21:18:218	Scanned 10 of 14. 71% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:21:18:218	Scanned 11 of 14. 78% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:21:18:218	Scanned 12 of 14. 85% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:21:18:218	Scanned 13 of 14. 92% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:21:18:218	Scanned 14 of 14. 100% done.
+06/17/26 07:21:18:218	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:21:18:218	Directory scan complete.
+06/17/26 07:23:49:727	Scanning files.
+06/17/26 07:23:49:727	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:23:49:731	Deleting 0 files... 0.00 MB
+06/17/26 07:23:49:731	File scan complete.
+06/17/26 07:23:49:732	Scanning 16 directories.
+06/17/26 07:23:49:733	Scanned 0 of 16. 0% done.
+06/17/26 07:23:49:733	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:23:49:734	Scanned 1 of 16. 6% done.
+06/17/26 07:23:49:734	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:23:49:734	Scanned 2 of 16. 12% done.
+06/17/26 07:23:49:734	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:23:49:734	Scanned 3 of 16. 18% done.
+06/17/26 07:23:49:734	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:23:49:734	Scanned 4 of 16. 25% done.
+06/17/26 07:23:49:734	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:23:49:735	Scanned 5 of 16. 31% done.
+06/17/26 07:23:49:735	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:23:49:735	Scanned 6 of 16. 37% done.
+06/17/26 07:23:49:735	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:23:49:735	Scanned 7 of 16. 43% done.
+06/17/26 07:23:49:735	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:23:49:735	Scanned 8 of 16. 50% done.
+06/17/26 07:23:49:736	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:23:49:736	Scanned 9 of 16. 56% done.
+06/17/26 07:23:49:736	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:23:49:736	Scanned 10 of 16. 62% done.
+06/17/26 07:23:49:736	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:23:49:736	Scanned 11 of 16. 68% done.
+06/17/26 07:23:49:736	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 07:23:49:737	Scanned 12 of 16. 75% done.
+06/17/26 07:23:49:737	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 07:23:49:737	Scanned 13 of 16. 81% done.
+06/17/26 07:23:49:737	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:23:49:737	Scanned 14 of 16. 87% done.
+06/17/26 07:23:49:737	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:23:49:737	Scanned 15 of 16. 93% done.
+06/17/26 07:23:49:737	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:23:49:738	Scanned 16 of 16. 100% done.
+06/17/26 07:23:49:738	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:23:49:738	Directory scan complete.
+06/17/26 07:40:51:821	Scanning files.
+06/17/26 07:40:51:821	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:40:51:821	Deleting 0 files... 0.00 MB
+06/17/26 07:40:51:821	File scan complete.
+06/17/26 07:40:51:821	Scanning 18 directories.
+06/17/26 07:40:51:821	Scanned 0 of 18. 0% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:40:51:821	Scanned 1 of 18. 5% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:40:51:821	Scanned 2 of 18. 11% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:40:51:821	Scanned 3 of 18. 16% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:40:51:821	Scanned 4 of 18. 22% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:40:51:821	Scanned 5 of 18. 27% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:40:51:821	Scanned 6 of 18. 33% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:40:51:821	Scanned 7 of 18. 38% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092\26-06-17
+06/17/26 07:40:51:821	Scanned 8 of 18. 44% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092
+06/17/26 07:40:51:821	Scanned 9 of 18. 50% done.
+06/17/26 07:40:51:821	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:40:51:836	Scanned 10 of 18. 55% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:40:51:836	Scanned 11 of 18. 61% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:40:51:836	Scanned 12 of 18. 66% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:40:51:836	Scanned 13 of 18. 72% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 07:40:51:836	Scanned 14 of 18. 77% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 07:40:51:836	Scanned 15 of 18. 83% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:40:51:836	Scanned 16 of 18. 88% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:40:51:836	Scanned 17 of 18. 94% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:40:51:836	Scanned 18 of 18. 100% done.
+06/17/26 07:40:51:836	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:40:51:836	Directory scan complete.
+06/17/26 07:50:40:048	Scanning files.
+06/17/26 07:50:40:048	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:50:40:056	Deleting 0 files... 0.00 MB
+06/17/26 07:50:40:056	File scan complete.
+06/17/26 07:50:40:064	Scanning 20 directories.
+06/17/26 07:50:40:064	Scanned 0 of 20. 0% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:50:40:064	Scanned 1 of 20. 5% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:50:40:064	Scanned 2 of 20. 10% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:50:40:064	Scanned 3 of 20. 15% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:50:40:064	Scanned 4 of 20. 20% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:50:40:064	Scanned 5 of 20. 25% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:50:40:064	Scanned 6 of 20. 30% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:50:40:064	Scanned 7 of 20. 35% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092\26-06-17
+06/17/26 07:50:40:064	Scanned 8 of 20. 40% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092
+06/17/26 07:50:40:064	Scanned 9 of 20. 45% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712\26-06-17
+06/17/26 07:50:40:064	Scanned 10 of 20. 50% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712
+06/17/26 07:50:40:064	Scanned 11 of 20. 55% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:50:40:064	Scanned 12 of 20. 60% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:50:40:064	Scanned 13 of 20. 65% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:50:40:064	Scanned 14 of 20. 70% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:50:40:064	Scanned 15 of 20. 75% done.
+06/17/26 07:50:40:064	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 07:50:40:072	Scanned 16 of 20. 80% done.
+06/17/26 07:50:40:072	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 07:50:40:072	Scanned 17 of 20. 85% done.
+06/17/26 07:50:40:072	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:50:40:072	Scanned 18 of 20. 90% done.
+06/17/26 07:50:40:072	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:50:40:072	Scanned 19 of 20. 95% done.
+06/17/26 07:50:40:072	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:50:40:072	Scanned 20 of 20. 100% done.
+06/17/26 07:50:40:072	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:50:40:072	Directory scan complete.
+06/17/26 07:51:39:884	Scanning files.
+06/17/26 07:51:39:884	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:51:39:892	Deleting 0 files... 0.00 MB
+06/17/26 07:51:39:892	File scan complete.
+06/17/26 07:51:39:892	Scanning 22 directories.
+06/17/26 07:51:39:900	Scanned 0 of 22. 0% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:51:39:900	Scanned 1 of 22. 4% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:51:39:900	Scanned 2 of 22. 9% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:51:39:900	Scanned 3 of 22. 13% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:51:39:900	Scanned 4 of 22. 18% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:51:39:900	Scanned 5 of 22. 22% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:51:39:900	Scanned 6 of 22. 27% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:51:39:900	Scanned 7 of 22. 31% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092\26-06-17
+06/17/26 07:51:39:900	Scanned 8 of 22. 36% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092
+06/17/26 07:51:39:900	Scanned 9 of 22. 40% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896\26-06-17
+06/17/26 07:51:39:900	Scanned 10 of 22. 45% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896
+06/17/26 07:51:39:900	Scanned 11 of 22. 50% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712\26-06-17
+06/17/26 07:51:39:900	Scanned 12 of 22. 54% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712
+06/17/26 07:51:39:900	Scanned 13 of 22. 59% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:51:39:900	Scanned 14 of 22. 63% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:51:39:900	Scanned 15 of 22. 68% done.
+06/17/26 07:51:39:900	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:51:39:908	Scanned 16 of 22. 72% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:51:39:908	Scanned 17 of 22. 77% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 07:51:39:908	Scanned 18 of 22. 81% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 07:51:39:908	Scanned 19 of 22. 86% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:51:39:908	Scanned 20 of 22. 90% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:51:39:908	Scanned 21 of 22. 95% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:51:39:908	Scanned 22 of 22. 100% done.
+06/17/26 07:51:39:908	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:51:39:908	Directory scan complete.
+06/17/26 07:54:14:309	Scanning files.
+06/17/26 07:54:14:309	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:54:14:309	Deleting 0 files... 0.00 MB
+06/17/26 07:54:14:309	File scan complete.
+06/17/26 07:54:14:327	Scanning 24 directories.
+06/17/26 07:54:14:327	Scanned 0 of 24. 0% done.
+06/17/26 07:54:14:328	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:54:14:328	Scanned 1 of 24. 4% done.
+06/17/26 07:54:14:328	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:54:14:328	Scanned 2 of 24. 8% done.
+06/17/26 07:54:14:328	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:54:14:329	Scanned 3 of 24. 12% done.
+06/17/26 07:54:14:329	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:54:14:329	Scanned 4 of 24. 16% done.
+06/17/26 07:54:14:329	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:54:14:329	Scanned 5 of 24. 20% done.
+06/17/26 07:54:14:329	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:54:14:329	Scanned 6 of 24. 25% done.
+06/17/26 07:54:14:329	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:54:14:329	Scanned 7 of 24. 29% done.
+06/17/26 07:54:14:329	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\15796\26-06-17
+06/17/26 07:54:14:329	Scanned 8 of 24. 33% done.
+06/17/26 07:54:14:329	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\15796
+06/17/26 07:54:14:330	Scanned 9 of 24. 37% done.
+06/17/26 07:54:14:330	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092\26-06-17
+06/17/26 07:54:14:330	Scanned 10 of 24. 41% done.
+06/17/26 07:54:14:330	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092
+06/17/26 07:54:14:330	Scanned 11 of 24. 45% done.
+06/17/26 07:54:14:330	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896\26-06-17
+06/17/26 07:54:14:330	Scanned 12 of 24. 50% done.
+06/17/26 07:54:14:330	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896
+06/17/26 07:54:14:330	Scanned 13 of 24. 54% done.
+06/17/26 07:54:14:330	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712\26-06-17
+06/17/26 07:54:14:331	Scanned 14 of 24. 58% done.
+06/17/26 07:54:14:331	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712
+06/17/26 07:54:14:331	Scanned 15 of 24. 62% done.
+06/17/26 07:54:14:331	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:54:14:331	Scanned 16 of 24. 66% done.
+06/17/26 07:54:14:331	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:54:14:331	Scanned 17 of 24. 70% done.
+06/17/26 07:54:14:331	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:54:14:331	Scanned 18 of 24. 75% done.
+06/17/26 07:54:14:331	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:54:14:331	Scanned 19 of 24. 79% done.
+06/17/26 07:54:14:332	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 07:54:14:332	Scanned 20 of 24. 83% done.
+06/17/26 07:54:14:332	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 07:54:14:332	Scanned 21 of 24. 87% done.
+06/17/26 07:54:14:332	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:54:14:332	Scanned 22 of 24. 91% done.
+06/17/26 07:54:14:332	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:54:14:332	Scanned 23 of 24. 95% done.
+06/17/26 07:54:14:332	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:54:14:332	Scanned 24 of 24. 100% done.
+06/17/26 07:54:14:332	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:54:14:332	Directory scan complete.
+06/17/26 07:54:50:859	Scanning files.
+06/17/26 07:54:50:859	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:54:50:866	Deleting 0 files... 0.00 MB
+06/17/26 07:54:50:866	File scan complete.
+06/17/26 07:54:50:868	Scanning 26 directories.
+06/17/26 07:54:50:869	Scanned 0 of 26. 0% done.
+06/17/26 07:54:50:869	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 07:54:50:870	Scanned 1 of 26. 3% done.
+06/17/26 07:54:50:870	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 07:54:50:870	Scanned 2 of 26. 7% done.
+06/17/26 07:54:50:870	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 07:54:50:870	Scanned 3 of 26. 11% done.
+06/17/26 07:54:50:871	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 07:54:50:871	Scanned 4 of 26. 15% done.
+06/17/26 07:54:50:871	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 07:54:50:871	Scanned 5 of 26. 19% done.
+06/17/26 07:54:50:871	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\12972\26-06-17
+06/17/26 07:54:50:871	Scanned 6 of 26. 23% done.
+06/17/26 07:54:50:871	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\12972
+06/17/26 07:54:50:871	Scanned 7 of 26. 26% done.
+06/17/26 07:54:50:871	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 07:54:50:871	Scanned 8 of 26. 30% done.
+06/17/26 07:54:50:871	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 07:54:50:872	Scanned 9 of 26. 34% done.
+06/17/26 07:54:50:872	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\15796\26-06-17
+06/17/26 07:54:50:872	Scanned 10 of 26. 38% done.
+06/17/26 07:54:50:872	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\15796
+06/17/26 07:54:50:872	Scanned 11 of 26. 42% done.
+06/17/26 07:54:50:872	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092\26-06-17
+06/17/26 07:54:50:872	Scanned 12 of 26. 46% done.
+06/17/26 07:54:50:872	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092
+06/17/26 07:54:50:872	Scanned 13 of 26. 50% done.
+06/17/26 07:54:50:872	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896\26-06-17
+06/17/26 07:54:50:872	Scanned 14 of 26. 53% done.
+06/17/26 07:54:50:872	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896
+06/17/26 07:54:50:873	Scanned 15 of 26. 57% done.
+06/17/26 07:54:50:873	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712\26-06-17
+06/17/26 07:54:50:873	Scanned 16 of 26. 61% done.
+06/17/26 07:54:50:873	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712
+06/17/26 07:54:50:873	Scanned 17 of 26. 65% done.
+06/17/26 07:54:50:873	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 07:54:50:873	Scanned 18 of 26. 69% done.
+06/17/26 07:54:50:873	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 07:54:50:873	Scanned 19 of 26. 73% done.
+06/17/26 07:54:50:873	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 07:54:50:874	Scanned 20 of 26. 76% done.
+06/17/26 07:54:50:874	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 07:54:50:874	Scanned 21 of 26. 80% done.
+06/17/26 07:54:50:874	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 07:54:50:874	Scanned 22 of 26. 84% done.
+06/17/26 07:54:50:874	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 07:54:50:874	Scanned 23 of 26. 88% done.
+06/17/26 07:54:50:874	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 07:54:50:874	Scanned 24 of 26. 92% done.
+06/17/26 07:54:50:874	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 07:54:50:874	Scanned 25 of 26. 96% done.
+06/17/26 07:54:50:874	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 07:54:50:875	Scanned 26 of 26. 100% done.
+06/17/26 07:54:50:875	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 07:54:50:875	Directory scan complete.
+06/17/26 08:09:29:616	Scanning files.
+06/17/26 08:09:29:617	Querying files in directory: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 08:09:29:621	Deleting 0 files... 0.00 MB
+06/17/26 08:09:29:621	File scan complete.
+06/17/26 08:09:29:624	Scanning 28 directories.
+06/17/26 08:09:29:624	Scanned 0 of 28. 0% done.
+06/17/26 08:09:29:624	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-16
+06/17/26 08:09:29:625	Scanned 1 of 28. 3% done.
+06/17/26 08:09:29:625	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger\26-06-17
+06/17/26 08:09:29:625	Scanned 2 of 28. 7% done.
+06/17/26 08:09:29:625	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\CleanupLogger
+06/17/26 08:09:29:626	Scanned 3 of 28. 10% done.
+06/17/26 08:09:29:626	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660\26-06-16
+06/17/26 08:09:29:626	Scanned 4 of 28. 14% done.
+06/17/26 08:09:29:626	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\11660
+06/17/26 08:09:29:626	Scanned 5 of 28. 17% done.
+06/17/26 08:09:29:627	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\12972\26-06-17
+06/17/26 08:09:29:627	Scanned 6 of 28. 21% done.
+06/17/26 08:09:29:627	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\12972
+06/17/26 08:09:29:627	Scanned 7 of 28. 25% done.
+06/17/26 08:09:29:627	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404\26-06-16
+06/17/26 08:09:29:627	Scanned 8 of 28. 28% done.
+06/17/26 08:09:29:627	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\14404
+06/17/26 08:09:29:627	Scanned 9 of 28. 32% done.
+06/17/26 08:09:29:627	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\15796\26-06-17
+06/17/26 08:09:29:627	Scanned 10 of 28. 35% done.
+06/17/26 08:09:29:627	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\15796
+06/17/26 08:09:29:628	Scanned 11 of 28. 39% done.
+06/17/26 08:09:29:628	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092\26-06-17
+06/17/26 08:09:29:628	Scanned 12 of 28. 42% done.
+06/17/26 08:09:29:628	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20092
+06/17/26 08:09:29:628	Scanned 13 of 28. 46% done.
+06/17/26 08:09:29:628	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896\26-06-17
+06/17/26 08:09:29:628	Scanned 14 of 28. 50% done.
+06/17/26 08:09:29:628	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\20896
+06/17/26 08:09:29:628	Scanned 15 of 28. 53% done.
+06/17/26 08:09:29:628	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712\26-06-17
+06/17/26 08:09:29:628	Scanned 16 of 28. 57% done.
+06/17/26 08:09:29:628	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21712
+06/17/26 08:09:29:629	Scanned 17 of 28. 60% done.
+06/17/26 08:09:29:629	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21856\26-06-17
+06/17/26 08:09:29:629	Scanned 18 of 28. 64% done.
+06/17/26 08:09:29:629	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\21856
+06/17/26 08:09:29:629	Scanned 19 of 28. 67% done.
+06/17/26 08:09:29:629	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976\26-06-16
+06/17/26 08:09:29:629	Scanned 20 of 28. 71% done.
+06/17/26 08:09:29:629	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\26976
+06/17/26 08:09:29:629	Scanned 21 of 28. 75% done.
+06/17/26 08:09:29:629	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252\26-06-17
+06/17/26 08:09:29:630	Scanned 22 of 28. 78% done.
+06/17/26 08:09:29:630	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\7252
+06/17/26 08:09:29:630	Scanned 23 of 28. 82% done.
+06/17/26 08:09:29:630	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348\26-06-17
+06/17/26 08:09:29:630	Scanned 24 of 28. 85% done.
+06/17/26 08:09:29:630	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8348
+06/17/26 08:09:29:631	Scanned 25 of 28. 89% done.
+06/17/26 08:09:29:631	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948\26-06-17
+06/17/26 08:09:29:631	Scanned 26 of 28. 92% done.
+06/17/26 08:09:29:631	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta\8948
+06/17/26 08:09:29:631	Scanned 27 of 28. 96% done.
+06/17/26 08:09:29:631	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger\Meta
+06/17/26 08:09:29:631	Scanned 28 of 28. 100% done.
+06/17/26 08:09:29:631	Current scan item: D:\Open_Dental\opendental_original\OpenDental\bin\Debug\Logger
+06/17/26 08:09:29:631	Directory scan complete.

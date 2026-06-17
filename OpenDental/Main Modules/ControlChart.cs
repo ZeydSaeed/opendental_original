@@ -6433,10 +6433,7 @@ namespace OpenDental {
 					return false;
 				}
 			}
-			if(_dateTimeShowStart.Year>1880 && PIn.Date(dataRow["ProcDate"].ToString()).Date<_dateTimeShowStart.Date) {
-				return false;
-			}
-			if(_dateTimeShowEnd.Year>1880 && PIn.Date(dataRow["ProcDate"].ToString()).Date>_dateTimeShowEnd.Date) {
+			if(!IsProcDateInShowRange(dataRow)) {
 				return false;
 			}
 			return true;
@@ -7969,7 +7966,6 @@ namespace OpenDental {
 					}
 					break;
 			}
-			//TODO: if proc Date is within show date range; return true;
 			return false;
 		}
 
@@ -8240,8 +8236,22 @@ namespace OpenDental {
 			if(!ProcStatDesired((ProcStat)PIn.Long(dataRow["ProcStatus"].ToString()),isLocked)) {
 				return false;
 			}
+			if(!IsProcDateInShowRange(dataRow)) {
+				return false;
+			}
 			// Put check for showing hygine in here
 			// Put check for showing films in here
+			return true;
+		}
+
+		///<summary>Returns false when the Show tab date range excludes the row's ProcDate. Matches Progress Notes and Graphical Tooth Chart filtering.</summary>
+		private bool IsProcDateInShowRange(DataRow dataRow) {
+			if(_dateTimeShowStart.Year>1880 && PIn.Date(dataRow["ProcDate"].ToString()).Date<_dateTimeShowStart.Date) {
+				return false;
+			}
+			if(_dateTimeShowEnd.Year>1880 && PIn.Date(dataRow["ProcDate"].ToString()).Date>_dateTimeShowEnd.Date) {
+				return false;
+			}
 			return true;
 		}		
 
