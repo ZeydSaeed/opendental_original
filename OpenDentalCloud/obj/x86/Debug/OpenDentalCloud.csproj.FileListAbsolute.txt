@@ -1,0 +1,17 @@
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\OpenDentalCloud.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\OpenDentalCloud.pdb
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\CodeBase.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Dropbox.Api.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Renci.SshNet.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Tao.Platform.Windows.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Newtonsoft.Json.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Microsoft.Web.WebView2.Core.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\Tao.OpenGl.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\VBbridges.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\bin\Debug\CodeBase.pdb
+d:\Open_Dental\opendental_original\OpenDentalCloud\obj\x86\Debug\OpenDentalCloud.csproj.AssemblyReference.cache
+d:\Open_Dental\opendental_original\OpenDentalCloud\obj\x86\Debug\OpenDentalCloud.csproj.CoreCompileInputs.cache
+d:\Open_Dental\opendental_original\OpenDentalCloud\obj\x86\Debug\OpenDent.75ABB740.Up2Date
+d:\Open_Dental\opendental_original\OpenDentalCloud\obj\x86\Debug\OpenDentalCloud.dll
+d:\Open_Dental\opendental_original\OpenDentalCloud\obj\x86\Debug\OpenDentalCloud.pdb

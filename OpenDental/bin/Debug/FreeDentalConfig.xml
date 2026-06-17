@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ConnectionSettings>
+    <DatabaseConnection>
+        <ComputerName>localhost</ComputerName>
+        <Database>demo</Database>
+        <User>root</User>
+        <Password>1</Password>
+        <MySQLPassHash></MySQLPassHash>
+        <NoShowOnStartup>False</NoShowOnStartup>
+        <DatabaseType>MySql</DatabaseType>
+        <UseDynamicMode>False</UseDynamicMode>
+    </DatabaseConnection>
+</ConnectionSettings>
